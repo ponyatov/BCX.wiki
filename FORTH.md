@@ -1,0 +1,7 @@
+The FORTH roots idea is making the programming system yourself as you want, it especially made as simple as it can be for programming language. So making this system you are following your thought about a not only domain you work but programming methods you want to use. FORTH means freedom, but freedom causes the responsibility to make many things from scratch if your way does not follow mainstream ruts.
+
+You should start with Leo Brodie's [[Starting FORTH|https://www.forth.com/starting-forth/]] and some reference implementation like [[gforth|http://gforth.org]], but to understand FORTH power as a cool embeddable scripting system you should in parallel write your own FORTH machine in any language you also know. If you are friendly with C(++) classical FORTH with bytecode interpreter will good for your exercises.
+
+If you want more powerful languages with rich libraries like Python or Java, there are more problems with emulating bare metal memory addressing then you'll get from its use. I fought with this problem many times, and finally, went away from the Standards and use addressing by names inside the universal container class.
+
+This project intended to be minimalist scripting engine for embedding into microcontroller devices, so bytecode interpreter the only one way to go.
